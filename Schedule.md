@@ -41,7 +41,7 @@ _BREAK_
 _BREAK_
 
 ## Building a piece together 
-FINAL TASK**: create a scene together where multiple faces are tracked (60 min)
+**FINAL TASK**: create a scene together where multiple faces are tracked (60 min)
 - create funny speech bubbles (written or drawn) that are somehow connected with the discussions above
 - we are taking photos of the bubbles, loading them into the code
 - assign self made speech bubbles to faces
