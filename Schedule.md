@@ -1,5 +1,6 @@
 ## Personal introduction 
 Getting to know each other, background, interests & previous programming experience. 
+
 _10 min_
 
 ## Short intro discussion to Data & Visualization
