@@ -1,7 +1,6 @@
 ## Personal introduction 
-Getting to know each other, background, interests & previous programming experience. 
-
 _10 min_
+Getting to know each other, background, interests & previous programming experience. 
 
 ## Short intro discussion to Data & Visualization
 What is data? How does it affect our life? We are reaching out topics like the type of data that are surrounding us and our everyday usage of data. After discussing the core principle, we have a look at how we are creating images: light, colors, pixels, shapes. This topic is then followed by how we can use these components to create some funny and useful data based images. 
