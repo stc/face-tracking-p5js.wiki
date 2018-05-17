@@ -24,11 +24,11 @@ _30 min_
 _BREAK_
 
 ## Create images with code (pt. 2)
-_30 min_
+_50 min_
 
 - Colors (color spaces, channels)
 - Shapes and forms (from simple like line, to complex, like a face)
-- **TASK**: draw a face from these simple shapes and colors, based on what we've learned (20 min)
+- **TASK**: draw a face from these simple shapes and colors, based on what we've learned
 
 _BREAK_
 
