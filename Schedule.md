@@ -15,7 +15,7 @@ _15 min_
 - How to use Brackets text editor
 - How to use Chrome for basic web development 
 
-## Basic intro to create images with code pt 1
+## Create images with code (pt. 1)
 _30 min_
 
 - Pixels (as fundamental building blocks)
@@ -23,7 +23,7 @@ _30 min_
 
 _BREAK_
 
-## Basic intro to create images with code pt 2
+## Create images with code (pt. 2)
 _30 min_
 
 - Colors (color spaces, channels)
