@@ -1,5 +1,5 @@
 ### Online Resources
-[Javascript tutorial at W3C](https://www.w3schools.com/js/default.asp)
+[Javascript tutorial at w3schools](https://www.w3schools.com/js/default.asp) (must site for CSS/HTML, too)
 
 [Introduction to p5js](https://p5js.org/get-started/)
 
