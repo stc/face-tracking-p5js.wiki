@@ -42,7 +42,7 @@ _10 min_
 - Beyond face: recognizing mood, sentiments and other meta data 
 
 ## Going through the example codes
-_40 min_
+_60 min_
 
 - Using the camera as input
 - Animating and moving elements on the screen
@@ -50,10 +50,7 @@ _40 min_
 - Speech bubbles (attach a speech bubble to each one's head)
 - Visualizing moods based on sentiments
 - Controlling the environment (point of view, colors, etc), based on head tracking
-
 - **TASK**: move your own previously created sketch as a mask with the webcam
-
-_20 min_
 
 _BREAK_
 
