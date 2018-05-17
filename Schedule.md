@@ -3,7 +3,7 @@ _10 min_
 
 Getting to know each other, background, interests & previous programming experience. 
 
-## Short intro discussion to Data & Visualization
+## Intro discussion on Data & Visualization
 _10 min_
 
 What is data? How does it affect our life? We are reaching out topics like the type of data that are surrounding us and our everyday usage of data. After discussing the core principle, we have a look at how we are creating images: light, colors, pixels, shapes. This topic is then followed by how we can use these components to create some funny and useful data based images. 
@@ -32,7 +32,7 @@ _30 min_
 
 _BREAK_
 
-## Short discussion on face & its role in society
+## Discussion on face & its role in society
 _10 min_  
 
 - How do we share our photos & faces among them? Face as data 
