@@ -16,6 +16,6 @@
 
 [3D Scene](https://www.auduno.com/headtrackr/examples/targets.html) where face position changes point of view
 
-[CVDazzle: Camouflage from Face Detection](https://cvdazzle.com/)
+[CVDazzle](https://cvdazzle.com/): Camouflage from Face Detection 
 
 
