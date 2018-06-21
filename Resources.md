@@ -7,11 +7,15 @@
 
 [Tutorial videos by Daniel Shiffman](http://shiffman.net/videos/)
 
+[Realtime Pose Estimation in the browser](https://medium.com/tensorflow/real-time-human-pose-estimation-in-the-browser-with-tensorflow-js-7dd0bc881cd5)
+
+[ml5js: Friendly Machine Learning for the Web](https://ml5js.org/)
 
 ### Interesting works
 [Streetview](https://alexhancock.github.io/street-facing/) using face as navigation input
 
 [3D Scene](https://www.auduno.com/headtrackr/examples/targets.html) where face position changes point of view
 
-_work in progress, to be extended_
+[CVDazzle: Camouflage from Face Detection](https://cvdazzle.com/)
+
 
